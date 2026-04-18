@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/Ted/Documents/Git Hub/FileReportsPOMPgFact/QAAutomationTesting">
+        <classes>
+            <class name="Tests.HomeTest">
+                <methods>
+                    <include name="test1_LogoRedirect"/>
+                    <include name="test2_HomeButtonVisible"/>
+                    <include name="test3_LoginButtonVisible"/>
+                    <include name="test4_LoginNavigation"/>
+                    <include name="test5_PostInfoComplete"/>
+                    <include name="test6_LikeButtonPresent"/>
+                    <include name="test7_PostDateFormat"/>
+                    <include name="test8_InvalidUrlHandling"/>
+                    <include name="test9_MinimumPostsLoaded"/>
+                    <include name="test10_ImagesVisible"/>
+                    <include name="test11_VerifySearchWithoutScrolling"/>
+                    <include name="test12_RedirectToLogin"/>
+                    <include name="test13_PageTitleAvailable"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
